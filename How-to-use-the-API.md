@@ -1,5 +1,3 @@
-Breakdown:
-
 The route is designed to handle up to three parameters in the URL, structured as "table/column/entry."
 
     Table: The "table" parameter represents any table within the "pog.db" database. You can select from various tables available in the database, such as "pogs", "Digipogs", or "pogColors"; "pogs" of course having the most usability.
